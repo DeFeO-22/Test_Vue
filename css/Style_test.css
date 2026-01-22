@@ -1,0 +1,92 @@
+*{
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body{
+    text-align: center;
+    background:rgb(56, 53, 53);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+
+h2{
+    color: white;
+}
+
+h3{
+    color: black;
+}
+
+.contenedor{    
+    background-color: thistle;
+    max-width: 420px;    
+    width: 90%;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+}
+
+#Pre_1,#Pre_2,#Pre_3,#Pre_4,#Pre_5,#Pre_6,#Pre_7,#Pre_8,#Pre_9,#Pre_10{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.img-pregunta{
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+.opciones{
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;              
+    margin-top: 10px;
+}
+
+.opciones button{
+    padding: 5px;
+    border: none;
+    border-radius: 12px;
+    background-color: rgb(189, 71, 189);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform .2s, background-color .2s;
+}
+
+.opciones button:hover{
+    background-color: rgb(160, 50, 160);
+    transform: scale(1.03);
+}
+
+#resultados{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+#cap_Nombre, li{
+    color: white;
+    list-style: none;
+}
+
+#resultados p{
+    text-align: center;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 20px;
+    max-width: 400px;
+    background: linear-gradient(135deg, #b56fd8, #7b3fe4);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    color: white;
+    font-weight: bold;
+}

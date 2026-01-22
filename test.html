@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Style_test.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <title>Test del gamer</title>
+</head>
+<body>
+    <header>
+        <h2 style="color: rgb(189, 71, 189)">Contesta las siguientes 10 preguntas y te diremos que tan gamer eres</h2>
+    </header>
+
+    <article id="cap_Nombre">
+        <h2>{{titulo}}</h2>
+        <input type="text" placeholder="Captura tu nombre" v-model ="newItem">{{newItem}}
+        <button class="btn btn-success" @click="guardar" >Guardar</button><br>
+    
+
+    <ul>
+        <li v-for="item in items" :key="item.id">{{item.label}}</li>
+    </ul>
+    </article>
+
+    <br>
+<section id="quiz">
+    <section id="Pre_1">
+        <div class="contenedor">
+            <h3>{{pregunta.texto}}</h3>
+            <img class="img-pregunta" src="img/Pre_1.jpg" alt="Pregunta_1">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p1 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p1">
+                a) 04 de marzo del 2000
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p1 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p1">
+                b) 12 de Febrero del 2003
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p1 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p1">
+                c) 5 de agosto del 1998
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_2">
+        <div class="contenedor">
+            <h3>¿Como se llama este personaje?</h3>
+            <img class="img-pregunta" src="img/Pre_2.jpg" alt="Pregunta_2">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p2 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p2">
+                a) Jhon Price
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p2 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p2">
+                b) Gost
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p2 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p2">
+                c) Soap
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_3">
+        <div class="contenedor">
+            <h3>¿A que pais pertenece este equipo de TKF 2002</h3>
+            <img class="img-pregunta" src="img/Pre_3.jpg" alt="Pregunta_3">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p3 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p3">
+                a) Japon
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p3 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p3">
+                b) Korea
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p3 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p3">
+                c) China
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_4">
+        <div class="contenedor">
+            <h3>¿Que juego se llevo el premio Game Of The Year (GOTY) en 2022?</h3>
+            <img class="img-pregunta" src="img/Pre_4.jpg" alt="Pregunta_4">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p4 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p4">
+                a) Horizon Forbidden West
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p4 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p4">
+                b) God of War: Ragnarok
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p4 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p4">
+                c) Elden Ring
+                </label>
+            </div>
+        </div>
+    </section>
+
+
+        <section id="Pre_5">
+        <div class="contenedor">
+            <h3>¿Cual de estos juegos no pertenece a la Game boy Advance</h3>
+            <img class="img-pregunta" src="img/Pre_5.jpg" alt="Pregunta_5">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p5 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p5">
+                a) Pokémon X / Y
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p5 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p5">
+                b) Castlevania: Aria of Sorrow
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p5 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p5">
+                c) Pokémon Esmerald
+                </label>
+            </div>
+        </div>
+    </section>
+
+     <section id="Pre_6">
+        <div class="contenedor">
+            <h3>¿A que genero pernecese Castlevania Symphony of the Ninght?</h3>
+            <img class="img-pregunta" src="img/Pre_6.jpg" alt="Pregunta_6">
+            
+            <div class="opciones">
+                <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p6 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p6">
+                a) RPG de acción
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p6 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p6">
+                b) Metroidvania
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p6 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p6">
+                c) Acción-Aventura
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_7">
+        <div class="contenedor">
+            <h3>¿Como se llama el protagonista de Outlast 1?</h3>
+            <img class="img-pregunta" src="img/Pre_7.jpg" alt="Pregunta_7">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p7 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p7">
+                a) Miles Upshur
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p7 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p7">
+                b) Martin Archimbaud
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p7 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p7">
+                c) Chris Walker
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_8">
+        <div class="contenedor">
+            <h3>¿A que clan pertenece Scorpion?</h3>
+            <img class="img-pregunta" src="img/Pre_8.jpg" alt="Pregunta_8">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p8 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p8">
+                a) Tarkatanos
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p8 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p8">
+                b) Lin Kuei
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p8 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p8">
+                c) Shirai Ryu
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_9">
+        <div class="contenedor">
+            <h3>¿Hasta que nivel se puede jugar en Pac-Man?</h3>
+            <img class="img-pregunta" src="img/Pre_9.jpg" alt="Pregunta_9">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p9 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p9">
+                a) 256
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p9 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p9">
+                b) 255
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p9 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p9">
+                c)245
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <section id="Pre_10">
+        <div class="contenedor">
+            <h3>¿Cuales de estos juegos ha sido desarrolado por Ubisoft?</h3>
+            <img class="img-pregunta" src="img/Pre_10.jpg" alt="Pregunta_10">
+            
+            <div class="opciones">
+                <label :class="{ seleccionado: respuestasUsuario.p10 === 'a' }">
+                <input type="radio" value="a" v-model="respuestasUsuario.p10">
+                a) Just Dance
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p10 === 'b' }">
+                <input type="radio" value="b" v-model="respuestasUsuario.p10">
+                b) Red Dead Redemption
+                </label>
+
+                <label :class="{ seleccionado: respuestasUsuario.p10 === 'c' }">
+                <input type="radio" value="c" v-model="respuestasUsuario.p10">
+                c) Animal Crossing
+                </label>
+            </div>
+        </div>
+    </section>
+</section>
+
+    <section id="resultados">
+        <div class="opciones">
+        <button @click="verResultados">Comprobar resultados</button>
+        </div>
+        <br>
+        <p v-if="mensajeFinal">
+            {{mensajeFinal}}
+            <br>
+            Aciertos: {{aciertos}}/10
+        </p>
+    </section>
+
+    <script src="js/script.js"></script> 
+
+    <script>
+        const mountedApp = ap1.mount('#resultados');
+        const mountedApp2 = ap2.mount('#quiz');
+        const mountedApp3 = ap3.mount('#cap_Nombre')
+    </script>
+</body>
+</html>
